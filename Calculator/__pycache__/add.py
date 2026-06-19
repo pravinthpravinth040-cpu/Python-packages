@@ -1,8 +1,6 @@
-num1 = int(input())
-num2 = int(input())
+a = str(input())
+b = int(input())
 
-if(num1 >= num2):
-    print("Greatest")
+print("My name is",a)
+print("My age is",b)
 
-else:
-    print("smaller")
